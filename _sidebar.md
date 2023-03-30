@@ -3,16 +3,8 @@
 
   ## 📕 [표준창 결제 메뉴얼](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC)
   [<샘플코드>](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#%EC%83%98%ED%94%8C%EC%BD%94%EB%93%9C)
-
-<details>
-<summary><a href="https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#1--%EC%97%B0%EB%8F%99%EA%B0%9C%EC%9A%94"> 1.연동개요 </a></summary>
-<div markdown="1">  
-
+  
    - 1.[ 연동개요](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#1--%EC%97%B0%EB%8F%99%EA%B0%9C%EC%9A%94)
-
-</div>
-</details>
-
    - 2.[ 결제연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#2-%EA%B2%B0%EC%A0%9C%EC%97%B0%EB%8F%99)
    - 3.[ 취소연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#3-%EC%B7%A8%EC%86%8C-%EC%97%B0%EB%8F%99)
    - 4.[ 결과 데이터 BackEnd 수신](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#4-%EA%B2%B0%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-backend-%EC%88%98%EC%8B%A0)
