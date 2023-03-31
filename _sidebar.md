@@ -19,7 +19,6 @@
     - 1.4 [ 휴대폰 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#14-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
     - 1.5 [ 문화상품권 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#15-%EB%AC%B8%ED%99%94%EC%83%81%ED%92%88%EA%B6%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
   - 2.[ 취소 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#2-%EC%B7%A8%EC%86%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
- 
      - 2.1 [결제 취소 결과 코드 ](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#21-%EA%B2%B0%EC%A0%9C-%EC%B7%A8%EC%86%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
      - 2.2 [가상계좌 환불 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#22-%EA%B0%80%EC%83%81%EA%B3%84%EC%A2%8C-%ED%99%98%EB%B6%88-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
   - 3.[ 카드사 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#3-%EC%B9%B4%EB%93%9C%EC%82%AC-%EC%BD%94%EB%93%9C)
