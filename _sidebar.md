@@ -36,3 +36,4 @@
      - 2.2 [가상계좌 환불 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#22-%EA%B0%80%EC%83%81%EA%B3%84%EC%A2%8C-%ED%99%98%EB%B6%88-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
   - 3.[ 카드사 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#3-%EC%B9%B4%EB%93%9C%EC%82%AC-%EC%BD%94%EB%93%9C)
  - 4.[ 은행코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#4--%EC%9D%80%ED%96%89-%EC%BD%94%EB%93%9C)
+ - 5.[ 빌키발급(삭제) 결과코드]()
