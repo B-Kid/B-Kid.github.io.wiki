@@ -5,6 +5,8 @@
    [<샘플 코드>](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#%EC%83%98%ED%94%8C%EC%BD%94%EB%93%9C)
    - 1.[ 연동개요](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#1--%EC%97%B0%EB%8F%99%EA%B0%9C%EC%9A%94)
    - 2.[ 결제연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#2-%EA%B2%B0%EC%A0%9C%EC%97%B0%EB%8F%99)
+     - 2.1[ 인증](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#21-%EC%9D%B8%EC%A6%9D) 
+     - 2.2[ 승인](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#22-%EC%8A%B9%EC%9D%B8)
    - 3.[ 취소연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#3-%EC%B7%A8%EC%86%8C-%EC%97%B0%EB%8F%99)
    - 4.[ 결과 데이터 BackEnd 수신](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#4-%EA%B2%B0%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-backend-%EC%88%98%EC%8B%A0)
    - 5.[ 현금영수증/매출전표 조회(출력) API 연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#5-%ED%98%84%EA%B8%88%EC%98%81%EC%88%98%EC%A6%9D-%EB%B0%8F-%EB%A7%A4%EC%B6%9C%EC%A0%84%ED%91%9C-%EC%A1%B0%ED%9A%8C%EC%B6%9C%EB%A0%A5-api-%EC%97%B0%EB%8F%99)
@@ -16,7 +18,9 @@
 
 - 1.[ 연동개요](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#1-%EC%97%B0%EB%8F%99%EA%B0%9C%EC%9A%94)
 - 2.[ 빌링연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#2-%EB%B9%8C%EB%A7%81%EC%97%B0%EB%8F%99) 
-  - 2.1[ 인증]
+  - 2.1[ 인증](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#21-%EC%9D%B8%EC%A6%9D)
+  - 2.2[ 빌키발급](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#22-%EB%B9%8C%ED%82%A4-%EB%B0%9C%EA%B8%89)
+  - 2.3[ 빌키승인](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#23-%EB%B9%8C%ED%82%A4-%EC%8A%B9%EC%9D%B8)
 - 3.[ 취소연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#3-%EC%B7%A8%EC%86%8C-%EC%97%B0%EB%8F%99)
 - 4.[ 결과 데이터 BackEnd 수신](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#4-%EA%B2%B0%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-backend-%EC%88%98%EC%8B%A0)
 
