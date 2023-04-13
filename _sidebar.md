@@ -15,7 +15,8 @@
  💡 [연동전 참고사항](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#-%EC%97%B0%EB%8F%99-%EC%A0%84-%EC%B0%B8%EA%B3%A0%EC%82%AC%ED%95%AD)
 
 - 1.[ 연동개요](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#1-%EC%97%B0%EB%8F%99%EA%B0%9C%EC%9A%94)
-- 2.[ 빌링연동]() 
+- 2.[ 빌링연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#2-%EB%B9%8C%EB%A7%81%EC%97%B0%EB%8F%99) 
+  - 2.1[ 인증]
 - 3.[ 취소연동](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#3-%EC%B7%A8%EC%86%8C-%EC%97%B0%EB%8F%99)
 - 4.[ 결과 데이터 BackEnd 수신](https://github.com/B-Kid/B-Kid.github.io/wiki/%ED%91%9C%EC%A4%80%EC%B0%BD-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#4-%EA%B2%B0%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-backend-%EC%88%98%EC%8B%A0)
 
