@@ -26,7 +26,7 @@
 
 ## 📡 결과 데이터 BackEnd 수신
 
-## 📑 현금영수증/매출전표 API 메뉴얼
+## 📑 영수증 조회 메뉴얼
 
 ## 📃 [코드 모음](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C)
  - 1.[ 결제 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#1-%EA%B2%B0%EC%A0%9C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
