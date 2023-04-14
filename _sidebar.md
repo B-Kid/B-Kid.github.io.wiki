@@ -20,16 +20,18 @@
 ## 📑[ 영수증 조회 ](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%98%81%EC%88%98%EC%A6%9D-%EC%A1%B0%ED%9A%8C-%EB%A9%94%EB%89%B4%EC%96%BC)
 ## 📃 [코드 모음](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C)
 <details markdown="1">
- - 1.<summart>[ 결제 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#1-%EA%B2%B0%EC%A0%9C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)</summary>
+ - 1.<summary>[ 결제 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#1-%EA%B2%B0%EC%A0%9C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)</summary>
   <div markdown="1">
+
     - 1.1 [ 신용카드 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#11-%EC%8B%A0%EC%9A%A9%EC%B9%B4%EB%93%9C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
     - 1.2 [ 계좌이체 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#12-%EA%B3%84%EC%A2%8C%EC%9D%B4%EC%B2%B4-%EA%B2%B0%EA%B3%BC%EC%BD%94%EB%93%9C) 
     - 1.3 [ 가상계좌 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#13-%EA%B0%80%EC%83%81%EA%B3%84%EC%A2%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
     - 1.4 [ 휴대폰 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#14-%ED%9C%B4%EB%8C%80%ED%8F%B0-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
     - 1.5 [ 문화상품권 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#15-%EB%AC%B8%ED%99%94%EC%83%81%ED%92%88%EA%B6%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
+  
   </div>
   </details>
-  
+
   - 2.[ 취소 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#2-%EC%B7%A8%EC%86%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
      - 2.1 [결제 취소 결과 코드 ](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#21-%EA%B2%B0%EC%A0%9C-%EC%B7%A8%EC%86%8C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
      - 2.2 [가상계좌 환불 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#22-%EA%B0%80%EC%83%81%EA%B3%84%EC%A2%8C-%ED%99%98%EB%B6%88-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
