@@ -21,9 +21,9 @@
 
 ## 📗[ 취소 ](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%B7%A8%EC%86%8C-%EB%A9%94%EB%89%B4%EC%96%BC)
 
-## 📡 결과 데이터 BackEnd 수신
+## 📡[ 결과 데이터 BackEnd 수신](https://github.com/B-Kid/B-Kid.github.io/wiki/%EA%B2%B0%EA%B3%BC-%EB%8D%B0%EC%9D%B4%ED%84%B0-BackEnd-%EC%88%98%EC%8B%A0)
 
-## 📑 영수증 조회 메뉴얼
+## 📑[ 영수증 조회 ](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%98%81%EC%88%98%EC%A6%9D-%EC%A1%B0%ED%9A%8C-%EB%A9%94%EB%89%B4%EC%96%BC)
 
 ## 📃 [코드 모음](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C)
  - 1.[ 결제 결과 코드](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%BD%94%EB%93%9C-%EB%AA%A8%EC%9D%8C#1-%EA%B2%B0%EC%A0%9C-%EA%B2%B0%EA%B3%BC-%EC%BD%94%EB%93%9C)
