@@ -19,7 +19,7 @@
   - 2.2[ 빌키발급](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#22-%EB%B9%8C%ED%82%A4-%EB%B0%9C%EA%B8%89)
   - 2.3[ 빌키승인](https://github.com/B-Kid/B-Kid.github.io/wiki/%EB%B9%8C%EB%A7%81-%EA%B2%B0%EC%A0%9C-%EB%A9%94%EB%89%B4%EC%96%BC#23-%EB%B9%8C%ED%82%A4-%EC%8A%B9%EC%9D%B8)
 
-## 📗[ 취소 메뉴얼](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%B7%A8%EC%86%8C-%EB%A9%94%EB%89%B4%EC%96%BC)
+## 📗[ 취소 ](https://github.com/B-Kid/B-Kid.github.io/wiki/%EC%B7%A8%EC%86%8C-%EB%A9%94%EB%89%B4%EC%96%BC)
 
 ## 📡 결과 데이터 BackEnd 수신
 
