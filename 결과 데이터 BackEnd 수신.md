@@ -163,7 +163,7 @@
     <td class="tg-cly1">취소일시</td>
   </tr>
   <tr>
-    <td class="tg-nrix" rowspan="10"><center>신용카드</center></td>
+    <td class="tg-nrix" rowspan="10" align="center">신용카드</td>
     <td class="tg-cly1">acqCardCd</td>
     <td class="tg-cly1">카드매입사코드</td>
     <td class="tg-cly1">acqCardCd</td>
