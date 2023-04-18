@@ -42,7 +42,7 @@
 </thead>
 <tbody>
   <tr>
-    <td class="tg-nrix" rowspan="20">공통</td>
+    <td class="tg-nrix" rowspan="20"><center>공통</center></td>
     <td class="tg-cly1">amt</td>
     <td class="tg-cly1">결제금액</td>
     <td class="tg-cly1">amt</td>
@@ -163,7 +163,7 @@
     <td class="tg-cly1">취소일시</td>
   </tr>
   <tr>
-    <td class="tg-nrix" rowspan="10">신용카드</td>
+    <td class="tg-nrix" rowspan="10"><center>신용카드</center></td>
     <td class="tg-cly1">acqCardCd</td>
     <td class="tg-cly1">카드매입사코드</td>
     <td class="tg-cly1">acqCardCd</td>
@@ -224,7 +224,7 @@
     <td class="tg-cly1">사용 포인트</td>
   </tr>
   <tr>
-    <td class="tg-nrix" rowspan="4">계좌이체</td>
+    <td class="tg-nrix" rowspan="4"><cetner>계좌이체</center></td>
     <td class="tg-cly1">appNo</td>
     <td class="tg-cly1">승인번호</td>
     <td class="tg-cly1">appNo</td>
@@ -249,7 +249,7 @@
     <td class="tg-cly1">결제 은행 이름</td>
   </tr>
   <tr>
-    <td class="tg-nrix" rowspan="5">가상계좌</td>
+    <td class="tg-nrix" rowspan="5"><center>가상계좌</center></td>
     <td class="tg-cly1">cashCrctFlg</td>
     <td class="tg-cly1">현금영수증&nbsp;&nbsp;&nbsp;발급여부<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(0:발급안함, 1:발급)</td>
     <td class="tg-cly1">cashCrctFlg</td>
@@ -280,7 +280,7 @@
     <td class="tg-cly1">가상계좌번호</td>
   </tr>
   <tr>
-    <td class="tg-nrix">휴대폰</td>
+    <td class="tg-nrix"><center>휴대폰</center></td>
     <td class="tg-cly1">socHpNo</td>
     <td class="tg-cly1">결제 휴대폰 번호 (마스킹 처리)</td>
     <td class="tg-cly1">socHpNo</td>
