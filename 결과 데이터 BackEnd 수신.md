@@ -249,7 +249,7 @@
     <td class="tg-cly1">결제 은행 이름</td>
   </tr>
   <tr>
-    <td class="tg-nrix" rowspan="5"><center>가상계좌2/center></td>
+    <td class="tg-nrix" rowspan="5"><center>가상계좌</center></td>
     <td class="tg-cly1">cashCrctFlg</td>
     <td class="tg-cly1">현금영수증&nbsp;&nbsp;&nbsp;발급여부<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(0:발급안함, 1:발급)</td>
     <td class="tg-cly1">cashCrctFlg</td>
