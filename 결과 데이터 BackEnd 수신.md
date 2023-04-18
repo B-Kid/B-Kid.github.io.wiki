@@ -234,9 +234,9 @@
   </tr>
   <tr>
     <td class="tg-cly1">cashCrctFlg</td>
-    <td class="tg-cly1">현금영수증&nbsp;&nbsp;&nbsp;발급여부<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(0:발급안함, 1:발급)</td>
+    <td class="tg-cly1">현금영수증 발급여부<br>(0:발급안함, 1:발급)</td>
     <td class="tg-cly1">cashCrctFlg</td>
-    <td class="tg-cly1">현금영수증&nbsp;&nbsp;&nbsp;발급여부<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(0:발급안함, 1:발급)</td>
+    <td class="tg-cly1">현금영수증 발급여부<br>(0:발급안함, 1:발급)</td>
   </tr>
   <tr>
     <td class="tg-cly1">cpCd</td>
